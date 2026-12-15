@@ -1,0 +1,135 @@
+/*=====STYLE BORDER BOX======*/ 
+* {
+    box-sizing: border-box;
+} 
+/*=====NAVIGATION=====*/
+nav {
+    font-family:'Courier New', Courier, monospace; 
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    font-family:sans-serif; 
+} 
+/*=====STYLING FOR LIST AND LIST ITEMS=====*/
+ul { 
+    border-style: 1px solid; 
+    background-color:#febe10; 
+    padding: 15px; 
+} 
+ul li {
+    color:#0000BD; 
+} 
+/*=====MAIN SYTLING=====*/ 
+#main {
+    border: 2px #000000; 
+    background-color: #f7f7f8;
+} 
+/*=====HERO STYLING=====*/
+#hero {
+    font-family:'Courier New', Courier, monospace; 
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    font-family:sans-serif; 
+    color:#4c0519;  
+}  
+/*=====HEADER AND BODY STYLING=====*/
+h1 { 
+    font-size: 1.5rem; 
+    font-weight: bold; 
+} 
+h2 {
+    font-size: 1rem;
+    font-weight: bold;
+} 
+h3 {
+    font-size: 0.5rem; 
+    font-weight: bold;
+}  
+body {
+    font-family:'Courier New', Courier, monospace; 
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    font-family:sans-serif;  
+    font-size: small;
+}
+/*=====ABOUT SECTION STYLING=====*/
+#about {
+    font-family:'Courier New', Courier, monospace; 
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    font-family:sans-serif; 
+    color:#4c0519;  
+} 
+/*=====GETTING STARTED=====*/ 
+#getting-started {
+    font-family:'Courier New', Courier, monospace; 
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    font-family:sans-serif; 
+    color:#4c0519;  
+} 
+/*=====FOOTER STYLING=====*/
+footer {
+    font-size: smaller; 
+    color: crimson; 
+    font-weight: bold; 
+} 
+/*====TRAIL STOP INTRO=====*/
+#intro {
+    font-family:'Courier New', Courier, monospace; 
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    font-family:sans-serif; 
+    color:#00289e;
+} 
+/*====STOPS TABLE====*/ 
+#stops-table {
+    border: 1px solid crimson;
+    padding: 10px;
+    text-align: center;
+}  
+/*======VISIT HOW-TO======*/
+#how-to-visit {
+    font-family:'Courier New', Courier, monospace; 
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    font-family:sans-serif; 
+    color:#00289e;
+} 
+/*======FLEX-ROW======*/
+.flex-row:hover::before,
+a:focus-visible {
+    display: flex; 
+    gap: 10px; 
+}
+/*=====FORM STYLING=====*/ 
+#plan-form {
+    font-family:'Courier New', Courier, monospace; 
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    font-family:sans-serif; 
+    color: #6F4949
+} 
+/*======DIV AND FIELDSET======*/
+div {
+    width: 300px;
+    padding: 20px; 
+    margin: 10px; 
+    background-color:#febe10; 
+    border: 2px solid #6F4949; 
+    text-align: center;
+} 
+fieldset {
+    background-color:#febe10; 
+    border: 2px solid #6F4949; 
+    text-align: center;
+} 
+/*======IMAGES======*/ 
+#gallery-images {
+    font-family:'Courier New', Courier, monospace; 
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    font-family:sans-serif; 
+    color:#00289e;
+} 
+figure {
+    font-family:'Courier New', Courier, monospace; 
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    font-family:sans-serif; 
+    color:#00289e; 
+    background-color: #febe10;
+} 
+input:focus-visible {
+    outline: 2px solid #000000; 
+    border-radius: 3px;
+}
