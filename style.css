@@ -1,0 +1,165 @@
+/*=====STYLE BORDER BOX======*/ 
+* {
+    box-sizing: border-box;
+}   
+/*======GOOGLE FONT======*/
+.oswald-uniquifier {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal; 
+  line-height: normal; 
+} 
+/*======NAVIGATION======*/ 
+nav ul {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 1rem; 
+    list-style: none;
+    margin: 0; 
+    padding: 0;
+} 
+nav a {
+    display: block; 
+    padding: 0.5rem 0.9rem; 
+    text-decoration: none; 
+    color: var(--color-primary);
+    font-weight: 600; 
+    border-radius: 4px;
+} 
+nav a:hover,
+nav a: focus-visible {
+    background-color: var(--color-primary); 
+    color: #ffffff;  
+} 
+nav a[aria-current="page"] {
+ border-bottom: 3px solid var(--color-accent);
+} 
+/*======SKIP NAVIGATION======*/
+/*Hidden off of screen until a keyboard user tabs to it*/ 
+.skip-link: link,
+.skip-link:visited {
+    position: absolute; 
+    top: 100%; 
+    left: 0; 
+    z-index: 999; 
+    padding: .5rem; 
+    text-decoration: none; 
+} 
+.skip-link:focus-visible {
+    top: 0;
+    outline-color: #4c0519; 
+}
+/*=====STYLING FOR LIST AND LIST ITEMS=====*/
+ul { 
+    border-style: 1px solid; 
+    background-color:#febe10; 
+    padding: 15px; 
+} 
+ul li {
+    color:#0000BD; 
+} 
+/*=====MAIN SYTLING=====*/ 
+#main {
+    border: 2px #000000; 
+    background-color: #f7f7f8;
+} 
+/*=====HERO STYLING=====*/
+#hero {
+    color:#4c0519;  
+}  
+/*=====HEADER AND BODY STYLING=====*/
+h1 { 
+    font-size: 1.5rem; 
+    font-weight: bold; 
+    line-height: normal;  
+
+} 
+h2 {
+    font-size: 1rem;
+    font-weight: bold; 
+    line-height: normal;
+} 
+h3 {
+    font-size: 0.5rem; 
+    font-weight: bold; 
+    line-height: normal;
+}  
+body {
+    font-size: normal;
+}
+/*=====ABOUT SECTION STYLING=====*/
+#about {
+    color:#4c0519;  
+} 
+/*=====GETTING STARTED=====*/ 
+#getting-started {
+    color:#4c0519;  
+} 
+/*=====FOOTER STYLING=====*/
+footer {
+    font-size: normal; 
+    color: crimson; 
+    font-weight: bold; 
+} 
+/*====TRAIL STOP INTRO=====*/
+#intro {
+    color:#00289e;
+} 
+/*====STOPS TABLE====*/ 
+#stops-table {
+    border: 1px solid crimson;
+    padding: 10px;
+    text-align: center;
+}  
+/*======VISIT HOW-TO======*/
+#how-to-visit {
+    color:#00289e;
+} 
+/*======FLEX-ROW======*/
+.flex-row:hover::before,
+a:focus-visible {
+    display: flex; 
+    gap: 10px; 
+}
+/*=====FORM STYLING=====*/ 
+#plan-form {
+    color: #6F4949
+} 
+/*======DIV AND FIELDSET======*/
+div {
+    width: 300px;
+    padding: 20px; 
+    margin: 10px; 
+    background-color:#febe10; 
+    border: 2px solid #6F4949; 
+    text-align: center;
+} 
+fieldset {
+    background-color:#febe10; 
+    border: 2px solid #6F4949; 
+    text-align: center;
+} 
+/*======IMAGES======*/ 
+#gallery-images {
+    color:#00289e;
+} 
+figure {
+    color:#00289e; 
+    background-color: #febe10;
+} 
+input:focus-visible {
+    outline: 2px solid #000000; 
+    border-radius: 3px;
+} 
+img {
+    max-width: 100%; 
+    height: auto;
+} 
+@media (min-width: 768px) {
+    nav {
+        position: horizontal;
+    }
+}
