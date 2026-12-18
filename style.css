@@ -2,13 +2,18 @@
 * {
     box-sizing: border-box;
 }   
+/*======STYLING======*/
+root {
+    --color-primary: #4c0519; 
+    --color-primary: #4c0519;
+}
 /*======GOOGLE FONT======*/
-.oswald-uniquifier {
-  font-family: "Oswald", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: normal;
-  font-style: normal; 
-  line-height: normal; 
+@font-face {
+    font-family: "Oswald";
+    src: url("Oswald/Oswald-VariableFont_wght.ttf") format("ttf");
+    font-weight: 400;
+    font-style: normal; 
+    font-display: swap; 
 } 
 /*======NAVIGATION======*/ 
 nav ul {
@@ -25,24 +30,24 @@ nav a {
     display: block; 
     padding: 0.5rem 0.9rem; 
     text-decoration: none; 
-    color: var(--color-primary);
+    color: var(#4c0519);
     font-weight: 600; 
     border-radius: 4px;
 } 
 nav a:hover,
-nav a: focus-visible {
-    background-color: var(--color-primary); 
+nav a:focus-visible {
+    background-color: var (#4c0519); 
     color: #ffffff;  
 } 
 nav a[aria-current="page"] {
- border-bottom: 3px solid var(--color-accent);
+ border-bottom: 3px solid var (#4c0519);
 } 
 /*======SKIP NAVIGATION======*/
 /*Hidden off of screen until a keyboard user tabs to it*/ 
-.skip-link: link,
+.skip-link:link,
 .skip-link:visited {
     position: absolute; 
-    top: 100%; 
+    top: -100%; 
     left: 0; 
     z-index: 999; 
     padding: .5rem; 
@@ -54,7 +59,7 @@ nav a[aria-current="page"] {
 }
 /*=====STYLING FOR LIST AND LIST ITEMS=====*/
 ul { 
-    border-style: 1px solid; 
+    border-style: solid; 
     background-color:#febe10; 
     padding: 15px; 
 } 
@@ -88,7 +93,7 @@ h3 {
     line-height: normal;
 }  
 body {
-    font-size: normal;
+    font-size: large;
 }
 /*=====ABOUT SECTION STYLING=====*/
 #about {
@@ -100,7 +105,7 @@ body {
 } 
 /*=====FOOTER STYLING=====*/
 footer {
-    font-size: normal; 
+    font-size: large; 
     color: crimson; 
     font-weight: bold; 
 } 
@@ -158,8 +163,9 @@ img {
     max-width: 100%; 
     height: auto;
 } 
+/*======NAVIGATION======*/ 
 @media (min-width: 768px) {
     nav {
-        position: horizontal;
+        position: row;
     }
-}
+} 
